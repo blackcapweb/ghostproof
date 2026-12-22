@@ -209,7 +209,7 @@
       <p class="lede">
         The verifier shows you a hidden pattern for a moment, then hides it again.
         A moment later it asks about <b>only some</b> of the cells. Prove you remember
-        exactly which of those were real &mdash; reveal nothing about the rest.
+        exactly which of those were real, and reveal nothing about the rest.
         <br><br>
         Five rounds. Get four right and your identity is verified.
       </p>
@@ -348,7 +348,7 @@
   }
 
   function showChallenge(){
-    setStatus('reveal only what is asked \u2014 click the cells you know were real', '');
+    setStatus('reveal only what is asked: click the cells you know were real', '');
     for (var i = 0; i < TOTAL_CELLS; i++){
       cellEl(i).classList.remove('locked');
     }
